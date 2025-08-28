@@ -1,0 +1,9 @@
+{
+    "rewrites": [
+        {
+            "source": "/api/cbr",
+            "destination": "/api/cbr.js"
+        }
+    ],
+    "public": "public"
+}
